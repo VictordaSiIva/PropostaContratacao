@@ -1,0 +1,11 @@
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/bin/Debug/net8.0/ContratacaoService.Core.deps.json
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/bin/Debug/net8.0/ContratacaoService.Core.dll
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/bin/Debug/net8.0/ContratacaoService.Core.pdb
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/obj/Debug/net8.0/ContratacaoService.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/obj/Debug/net8.0/ContratacaoService.Core.AssemblyInfoInputs.cache
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/obj/Debug/net8.0/ContratacaoService.Core.AssemblyInfo.cs
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/obj/Debug/net8.0/ContratacaoService.Core.csproj.CoreCompileInputs.cache
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/obj/Debug/net8.0/ContratacaoService.Core.dll
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/obj/Debug/net8.0/refint/ContratacaoService.Core.dll
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/obj/Debug/net8.0/ContratacaoService.Core.pdb
+/home/ubuntu/ContratacaoService/ContratacaoService.Core/obj/Debug/net8.0/ref/ContratacaoService.Core.dll

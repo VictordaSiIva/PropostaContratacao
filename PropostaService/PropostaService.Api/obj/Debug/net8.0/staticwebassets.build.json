@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mrTS4zzItM8oVAihZsCiC3mW4s5+ePNYQ+wxh7obKaI=",
+  "Source": "PropostaService.Api",
+  "BasePath": "_content/PropostaService.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

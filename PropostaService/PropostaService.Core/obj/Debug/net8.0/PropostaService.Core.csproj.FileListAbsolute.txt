@@ -1,0 +1,11 @@
+/home/ubuntu/PropostaService/PropostaService.Core/bin/Debug/net8.0/PropostaService.Core.deps.json
+/home/ubuntu/PropostaService/PropostaService.Core/bin/Debug/net8.0/PropostaService.Core.dll
+/home/ubuntu/PropostaService/PropostaService.Core/bin/Debug/net8.0/PropostaService.Core.pdb
+/home/ubuntu/PropostaService/PropostaService.Core/obj/Debug/net8.0/PropostaService.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/PropostaService/PropostaService.Core/obj/Debug/net8.0/PropostaService.Core.AssemblyInfoInputs.cache
+/home/ubuntu/PropostaService/PropostaService.Core/obj/Debug/net8.0/PropostaService.Core.AssemblyInfo.cs
+/home/ubuntu/PropostaService/PropostaService.Core/obj/Debug/net8.0/PropostaService.Core.csproj.CoreCompileInputs.cache
+/home/ubuntu/PropostaService/PropostaService.Core/obj/Debug/net8.0/PropostaService.Core.dll
+/home/ubuntu/PropostaService/PropostaService.Core/obj/Debug/net8.0/refint/PropostaService.Core.dll
+/home/ubuntu/PropostaService/PropostaService.Core/obj/Debug/net8.0/PropostaService.Core.pdb
+/home/ubuntu/PropostaService/PropostaService.Core/obj/Debug/net8.0/ref/PropostaService.Core.dll
